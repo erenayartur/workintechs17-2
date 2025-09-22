@@ -1,7 +1,6 @@
 package com.workintech.s17d2;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.workintech.s17d2.model.*;
 import com.workintech.s17d2.rest.DeveloperController;
 import com.workintech.s17d2.tax.DeveloperTax;
 import org.junit.jupiter.api.*;
@@ -20,6 +19,13 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+import com.workintech.s17d2.model.Developer;
+import com.workintech.s17d2.model.Experience;
+import com.workintech.s17d2.model.JuniorDeveloper;
+import com.workintech.s17d2.model.MidDeveloper;
+import com.workintech.s17d2.model.SeniorDeveloper;
+import com.workintech.s17d2.rest.DeveloperController;
+import com.workintech.s17d2.tax.DeveloperTax;
 
 @WebMvcTest(value = { DeveloperController.class})
 @TestMethodOrder(MethodOrderer.OrderAnnotation.class)
